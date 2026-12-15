@@ -1,5 +1,7 @@
 # Komori
 
+[![Build & Test](https://github.com/klein-art/komori-app/actions/workflows/build.yml/badge.svg)](https://github.com/klein-art/komori-app/actions/workflows/build.yml)
+
 Komori is a free and open-source manga, webtoon and comic reader for Android.
 It focuses on a clean reading experience, a customizable library, offline
 downloads and broad tracker support.
