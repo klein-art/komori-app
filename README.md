@@ -34,6 +34,12 @@ for people who want a different look and a few changed behaviours:
 Everything else — reading modes, trackers, backup, library categories — follows
 Mihon, and Komori can pick up fixes from upstream.
 
+## Screenshots
+
+| Discover | Library | History | Profile |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/discover.jpg" width="180" alt="Discover screen"> | <img src="docs/screenshots/library.jpg" width="180" alt="Library screen"> | <img src="docs/screenshots/history.jpg" width="180" alt="History screen"> | <img src="docs/screenshots/profile.jpg" width="180" alt="Profile screen"> |
+
 ## Features
 
 - Local reading of content.

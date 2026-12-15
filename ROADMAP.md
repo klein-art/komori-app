@@ -5,7 +5,6 @@ intentions rather than commitments.
 
 ## Now
 
-- Add real screenshots of the app to the README and the store listing.
 - Keep the downloads view accurate when downloads are added or removed outside
   the app.
 - Pick up applicable fixes from Mihon upstream.
