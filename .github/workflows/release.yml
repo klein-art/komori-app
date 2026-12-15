@@ -48,6 +48,9 @@ jobs:
         with:
           cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
 
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
       - name: Decode signing keystore
         run: echo "$SIGNING_KEY" | base64 -d > "${{ runner.temp }}/komori.keystore"
         env:
