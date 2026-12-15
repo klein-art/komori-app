@@ -89,6 +89,9 @@ To get new releases automatically, add this repository URL to
 https://github.com/klein-art/komori-app
 ```
 
+Release announcements are also posted to [@komori_app](https://t.me/komori_app)
+on Telegram.
+
 ## Building
 
 You need:
