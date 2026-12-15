@@ -29,8 +29,9 @@ you.
 
 ## Getting help
 
-Open an issue in the [Komori repository](https://github.com/klein-art/komori-app/issues)
-if you have questions about the codebase or need help with a contribution.
+Questions about the codebase or about using Komori belong in
+[Discussions](https://github.com/klein-art/komori-app/discussions); the issue
+tracker is for reproducible bugs and concrete feature requests.
 
 # Translations
 

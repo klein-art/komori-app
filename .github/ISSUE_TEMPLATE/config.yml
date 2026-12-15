@@ -1,1 +1,8 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Questions and setup help
+    url: https://github.com/klein-art/komori-app/discussions
+    about: Ask for help with building, installing or using Komori.
+  - name: Security reports
+    url: https://github.com/klein-art/komori-app/security/advisories/new
+    about: Report a vulnerability privately instead of opening an issue.
