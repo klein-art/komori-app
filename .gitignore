@@ -1,0 +1,27 @@
+# Build files
+.gradle
+.gradle-home
+.kotlin
+build
+
+# IDE files
+*.iml
+.idea/*
+!.idea/icon.svg
+/captures
+
+# Local tooling
+.opencode
+
+# Configuration files
+keystore.properties
+local.properties
+*.jks
+*.keystore
+
+# Local release artifacts
+/Komori.apk
+/komori-wordpress.zip
+
+# macOS specific files
+.DS_Store

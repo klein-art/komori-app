@@ -1,0 +1,15 @@
+Komori — حزمة المشروع والبناء
+==============================
+
+التثبيت المباشر:
+- ثبّت Komori.apk لمعظم الهواتف الحديثة (arm64-v8a)، أو اختر ملف APK المطابق للمعمارية من app\build\outputs\apk\release.
+
+بناء APK من المصدر على Windows:
+1. ثبّت Android Studio، وJDK 21، ومن Android SDK Manager ثبّت Android SDK Platform 37 وNDK 29.0.14206865.
+2. اضبط JAVA_HOME على مجلد JDK 21، واضبط ANDROID_HOME على مجلد Android SDK.
+3. فك ضغط المشروع، ثم شغّل build-Komori.bat.
+4. ستجد حزم التثبيت المضغوطة حسب المعمارية في app\build\outputs\apk\release. ينشئ البناء أيضًا Komori.apk لمعظم الهواتف الحديثة (arm64-v8a).
+
+يمكن أيضًا فتح المجلد في Android Studio واختيار Build > Build APK(s).
+هذه حزم Release مضغوطة وموقعة محليًا للتثبيت المباشر، وليست موقعة للنشر على المتجر.
+المصادر والبناء مبنيان على Mihon؛ ملف LICENSE وإشعار المصدر مرفقان.

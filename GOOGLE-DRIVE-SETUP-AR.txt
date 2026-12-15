@@ -1,0 +1,46 @@
+Komori — تفعيل الدخول بحساب Google ومزامنة Google Drive
+========================================================
+
+الكود جاهز، لكن Google لا تسمح بتسجيل الدخول إلا بعد تعريف بصمة التطبيق في Google Cloud.
+تُعمل هذه الخطوات مرة واحدة لكل مفتاح توقيع تُثبّت به النسخة.
+
+1) ابنِ النسخة التي ستثبتها:
+   افتح PowerShell في مجلد المشروع، واضبط JAVA_HOME إن لزم، ثم شغّل:
+   .\gradlew.bat assembleDebug
+
+2) احصل على بصمة SHA-1 من ملف APK نفسه:
+   & "$env:ProgramFiles\Android\Android Studio\jbr\bin\keytool.exe" -printcert -jarfile app\build\outputs\apk\debug\app-debug.apk
+   انسخ قيمة SHA1 الظاهرة.
+
+   إن استخدمت build-Komori.bat فاستخرج البصمة من ملف APK الناتج في
+   app\build\outputs\apk\release بالطريقة نفسها.
+
+3) أنشئ مشروعًا في https://console.cloud.google.com
+4) من APIs & Services > Library فعّل Google Drive API.
+5) من Google Auth Platform / OAuth consent screen:
+   - اختر External (أو Internal لحساب Workspace).
+   - أضف بريدك في Test users إذا كانت الشاشة في وضع Testing.
+   - أضف الصلاحيتين:
+       https://www.googleapis.com/auth/drive.appdata
+       https://www.googleapis.com/auth/userinfo.email
+6) من Credentials > Create credentials > OAuth client ID > Android:
+   - Package name: app.komori
+   - SHA-1: البصمة من الخطوة 2.
+7) ثبّت الـ APK الذي أخذت منه البصمة، ثم افتح:
+   More > Settings > Data and storage > Google Drive sync > Sign in with Google.
+   إذا كانت نسخة قديمة مثبتة بتوقيع مختلف، أزل تثبيتها أولًا قبل تثبيت النسخة الجديدة.
+
+بعد تسجيل الدخول:
+- Back up to Google Drive: ينشئ نسخة .tachibk ويرفعها الآن.
+- Upload backups automatically: يرفع النسخة بعد كل نسخ احتياطي تلقائي أو يدوي.
+- Restore from Google Drive: ينزّل آخر نسخة ويفتح شاشة الاستعادة.
+- Sign out: يلغي صلاحية الوصول ويعيد الحالة إلى غير متصل.
+
+ملاحظات:
+- النسخة تُحفظ في App Data Folder الخاص بالتطبيق داخل Drive، وهو مجلد مخفي لا يظهر في
+  Drive العادي، ولا يستطيع التطبيق رؤية بقية ملفات Drive.
+- لا يوجد سيرفر ولا refresh token على الجهاز؛ صلاحية الوصول تُلغى عند Sign out.
+- المزامنة تشمل محتوى النسخة الاحتياطية كاملًا (المكتبة والإعدادات)، وليس قائمة المفضلة فقط.
+- إذا تغيّر مفتاح التوقيع (مثلًا ثبّت نسخة موقعة بمفتاح آخر) يجب تسجيل بصمة SHA-1 الجديدة.
+- إذا ظهر خطأ DEVELOPER_ERROR (رمز 10) عند الدخول، فالبصمة أو اسم الحزمة لا يطابقان
+  النسخة المثبتة، أو لم يُفعّل Google Drive API.

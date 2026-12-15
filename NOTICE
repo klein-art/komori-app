@@ -1,0 +1,17 @@
+Komori
+Copyright 2026 Komori contributors
+
+This product includes software derived from Mihon
+(https://github.com/mihonapp/mihon), Copyright the Mihon Open Source Project and
+contributors, licensed under the Apache License, Version 2.0.
+
+It also includes software derived from Tachiyomi
+(https://github.com/tachiyomiorg/tachiyomi), Copyright Javier Tomas and the
+Tachiyomi contributors, licensed under the Apache License, Version 2.0.
+
+Changes from the upstream projects include rebranding as Komori, an interface
+and theme redesign, and other modifications described in the commit history and
+CHANGELOG.md. Original copyright and licence notices in source files are
+retained.
+
+The Apache License, Version 2.0 is included in the LICENSE file.
