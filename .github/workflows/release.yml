@@ -57,7 +57,7 @@ jobs:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
 
       - name: Build
-        run: ./gradlew assembleRelease -Pdist=github
+        run: ./gradlew assembleRelease -Pdist=github -Pinclude-telemetry=false
         env:
           storeFile: ${{ runner.temp }}/komori.keystore
           storePassword: ${{ secrets.KEY_STORE_PASSWORD }}
