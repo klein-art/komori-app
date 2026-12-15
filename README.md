@@ -122,6 +122,8 @@ the issue tracker.
 Translations live in `i18n/src/commonMain/moko-resources`; missing or corrected
 strings can be submitted as a pull request.
 
+[ROADMAP.md](ROADMAP.md) lists what is planned next.
+
 ## Security
 
 Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
