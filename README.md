@@ -1,6 +1,16 @@
+<div align="center">
+
+<img src=".github/assets/logo.png" width="140" alt="Komori">
+
 # Komori
 
+**A free and open-source manga, webtoon and comic reader for Android.**
+
 [![Build & Test](https://github.com/klein-art/komori-app/actions/workflows/build.yml/badge.svg)](https://github.com/klein-art/komori-app/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/klein-art/komori-app)](https://github.com/klein-art/komori-app/releases)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
+</div>
 
 Komori is a free and open-source manga, webtoon and comic reader for Android.
 It focuses on a clean reading experience, a customizable library, offline
@@ -18,26 +28,38 @@ not affiliated with or endorsed by either project.
 - Tracker support for MangaBaka, MyAnimeList, AniList, Kitsu, MangaUpdates,
   Shikimori, Bangumi and Hikka.
 - Library categories, filters and automatic chapter updates.
-- Offline downloads with a dedicated downloaded-library view.
+- Offline downloads with a dedicated downloaded-library view that lists every
+  downloaded title, including ones that are not in the library.
 - Light and dark themes.
 - Local and cloud backup support.
 
-Komori requires Android 8.0 or newer.
-
 ## Download
 
+Komori requires Android 8.0 or newer.
+
 APK builds are published on the
-[Releases](https://github.com/klein-art/komori-app/releases) page.
+[Releases](https://github.com/klein-art/komori-app/releases) page. Download the
+`arm64-v8a` build unless you know your device needs another architecture, then
+open the file on the device to install it.
+
+Release builds are signed with a development key, so Android asks you to allow
+installing apps from that source. A build signed with a different key cannot be
+installed over an existing installation.
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 ## Building
 
-You need the Android SDK and a JDK compatible with the project's Gradle setup.
+You need:
+
+- JDK 21.
+- The Android SDK with platform 37.2 and NDK 29.0.14206865.
 
 ```shell
-./gradlew assembleDebug
+./gradlew assembleRelease
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/`.
+The APKs are written to `app/build/outputs/apk/release/`.
 
 To run the project checks:
 
@@ -45,13 +67,20 @@ To run the project checks:
 ./gradlew check
 ```
 
+`docs/build/build-Komori.bat` wraps a Windows build and copies the `arm64-v8a`
+APK to `Komori.apk` for convenience.
+
 ## Project layout
 
 - `app`: Android application and Compose UI.
+- `core`, `core-metadata`: shared Android building blocks.
 - `domain`: use cases, models and repository contracts.
 - `data`: database, network and repository implementations.
 - `source-api`, `source-local`: source and local-reading APIs.
+- `presentation-core`, `presentation-widget`: shared presentation code and the
+  home-screen widget.
 - `i18n`: translated UI strings.
+- `telemetry`: optional crash reporting, disabled in the published builds.
 
 ## Contributing
 
@@ -62,8 +91,16 @@ Bug reports and pull requests are welcome in the
 Before opening an issue, check that the problem is reproducible with the latest
 build and include the app version, Android version and relevant logs.
 
+Questions and setup help belong in
+[Discussions](https://github.com/klein-art/komori-app/discussions) rather than
+the issue tracker.
+
 Translations live in `i18n/src/commonMain/moko-resources`; missing or corrected
 strings can be submitted as a pull request.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## Credits and license
 
