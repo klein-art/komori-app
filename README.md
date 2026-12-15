@@ -79,6 +79,9 @@ APK to `Komori.apk` for convenience.
 - `i18n`: translated UI strings.
 - `telemetry`: optional crash reporting, disabled in the published builds.
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how the modules depend on
+each other.
+
 ## Contributing
 
 Bug reports and pull requests are welcome in the

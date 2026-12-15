@@ -3,6 +3,9 @@
 Notes that are useful while working on Komori but aren't part of the product
 documentation.
 
+- [`ARCHITECTURE.md`](ARCHITECTURE.md): how the modules fit together and what
+  the build variants do.
+
 ## design
 
 - [`DESIGN_PLAN.md`](design/DESIGN_PLAN.md): the visual direction and how it maps
