@@ -1,20 +1,17 @@
 <div align="center">
-
-<img src=".github/assets/logo.png" width="140" alt="Komori">
-
-# Komori
-
-**A free and open-source manga, webtoon and comic reader for Android.**
-
-[![Build & Test](https://github.com/klein-art/komori-app/actions/workflows/build.yml/badge.svg)](https://github.com/klein-art/komori-app/actions/workflows/build.yml)
-[![Latest release](https://img.shields.io/github/v/release/klein-art/komori-app)](https://github.com/klein-art/komori-app/releases)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-
+  <img src=".github/assets/logo.png" width="140" alt="Komori">
+  <h1>Komori</h1>
+  <p>A free and open-source manga, webtoon and comic reader for Android.</p>
+  <p>
+    <a href="https://github.com/klein-art/komori-app/actions/workflows/build.yml"><img src="https://github.com/klein-art/komori-app/actions/workflows/build.yml/badge.svg" alt="Build & Test"></a>
+    <a href="https://github.com/klein-art/komori-app/releases"><img src="https://img.shields.io/github/v/release/klein-art/komori-app" alt="Latest release"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache 2.0"></a>
+  </p>
 </div>
 
-Komori is a free and open-source manga, webtoon and comic reader for Android.
-It focuses on a clean reading experience, a customizable library, offline
-downloads and broad tracker support.
+Komori focuses on a clean reading experience, a customizable library, offline
+downloads and broad tracker support. It is built with Kotlin and Jetpack
+Compose and follows Material 3.
 
 Komori is an independent fork of [Mihon](https://github.com/mihonapp/mihon), which
 continues the [Tachiyomi](https://github.com/tachiyomiorg/tachiyomi) project. It is
