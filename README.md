@@ -17,6 +17,23 @@ Komori is an independent fork of [Mihon](https://github.com/mihonapp/mihon), whi
 continues the [Tachiyomi](https://github.com/tachiyomiorg/tachiyomi) project. It is
 not affiliated with or endorsed by either project.
 
+## Why Komori instead of Mihon?
+
+Komori is a young fork and does not try to beat Mihon feature for feature. It is
+for people who want a different look and a few changed behaviours:
+
+- **Its own visual identity.** The interface follows an "Ink & Vermilion" theme:
+  warm ink-black surfaces, washi-coloured text, editorial serif headings and
+  hairline dividers. See
+  [docs/design/DESIGN_PLAN.md](docs/design/DESIGN_PLAN.md) for the full direction.
+- **A downloads view that lists everything you downloaded**, including titles
+  that are not in your library, and refreshes while downloads change.
+- **No telemetry and no upstream branding.** Published builds ship without crash
+  reporting and without Mihon's links or support campaign.
+
+Everything else — reading modes, trackers, backup, library categories — follows
+Mihon, and Komori can pick up fixes from upstream.
+
 ## Features
 
 - Local reading of content.
@@ -44,6 +61,13 @@ installing apps from that source. A build signed with a different key cannot be
 installed over an existing installation.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+
+To get new releases automatically, add this repository URL to
+[Obtainium](https://github.com/ImranR98/Obtainium):
+
+```
+https://github.com/klein-art/komori-app
+```
 
 ## Building
 
