@@ -17,6 +17,20 @@ Komori is an independent fork of [Mihon](https://github.com/mihonapp/mihon), whi
 continues the [Tachiyomi](https://github.com/tachiyomiorg/tachiyomi) project. It is
 not affiliated with or endorsed by either project.
 
+## العربية
+
+كوموري قارئ مانغا وويبتون وقصص مصوّرة مجاني ومفتوح المصدر لأندرويد، بواجهة
+عربية كاملة تدعم الاتجاه من اليمين إلى اليسار.
+
+- تصميم «Ink & Vermilion» بخطوط عناوين تحريرية وفواصل رفيعة ووضع داكن حقيقي.
+- تنزيل الفصول للقراءة دون اتصال، وتبويب «التنزيلات» يعرض كل ما نزّلته حتى لو لم
+  يكن في المكتبة.
+- مزامنة تقدّم القراءة مع MangaBaka وMyAnimeList وAniList وKitsu وغيرها.
+- بلا تتبّع ولا إعلانات، والتطبيق لا يستضيف أي محتوى.
+
+[حمّل أحدث إصدار](https://github.com/klein-art/komori-app/releases) — يتطلب أندرويد 8.0
+أو أحدث. راجع [ROADMAP.md](ROADMAP.md) لمعرفة ما هو قادم.
+
 ## Why Komori instead of Mihon?
 
 Komori is a young fork and does not try to beat Mihon feature for feature. It is
