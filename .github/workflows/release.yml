@@ -124,13 +124,17 @@ jobs:
         run: |
           set -e
 
-          mv app/build/outputs/apk/foss/app-universal-foss.apk komori-${{ needs.get_tag.outputs.tag }}-foss.apk
+          for f in app/build/outputs/apk/foss/*.apk; do
+            base="$(basename "$f" .apk)"
+            suffix="${base#app-}"
+            mv "$f" "komori-${{ needs.get_tag.outputs.tag }}-${suffix}.apk"
+          done
 
       - name: Upload APK
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: komori-foss
-          path: komori-${{ needs.get_tag.outputs.tag }}-foss.apk
+          path: komori-${{ needs.get_tag.outputs.tag }}-*-foss.apk
 
   release:
     if: github.repository == 'klein-art/komori-app'
@@ -171,7 +175,7 @@ jobs:
             > ### If you are unsure which version to download then go with `komori-${{ needs.get_tag.outputs.tag }}.apk`
           files: |
             komori-${{ needs.get_tag.outputs.tag }}.apk
-            komori-${{ needs.get_tag.outputs.tag }}-foss.apk
+            komori-${{ needs.get_tag.outputs.tag }}-*-foss.apk
             komori-armeabi-v7a-${{ needs.get_tag.outputs.tag }}.apk
             komori-x86-${{ needs.get_tag.outputs.tag }}.apk
             komori-x86_64-${{ needs.get_tag.outputs.tag }}.apk
