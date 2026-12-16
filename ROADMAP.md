@@ -11,10 +11,7 @@ intentions rather than commitments.
 
 ## Next
 
-- Sign release builds with a dedicated release key instead of the development
-  key.
 - Add tests around the downloads view and library behaviour.
-- Publish releases through the release workflow once signing secrets are set up.
 
 ## Later
 

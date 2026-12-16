@@ -76,9 +76,10 @@ APK builds are published on the
 `arm64-v8a` build unless you know your device needs another architecture, then
 open the file on the device to install it.
 
-Release builds are signed with a development key, so Android asks you to allow
-installing apps from that source. A build signed with a different key cannot be
-installed over an existing installation.
+Release builds starting with 1.0.2 are signed with Komori's release key, so
+newer releases install over older ones. Earlier versions were signed with a
+development key: uninstall 1.0.1 or older before installing 1.0.2. Android
+asks you to allow installing apps from that source.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 

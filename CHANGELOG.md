@@ -2,6 +2,13 @@
 
 All notable changes to Komori are documented in this file.
 
+## [1.0.2] - 2026-12-16
+
+### Changed
+
+- Sign release builds with a dedicated release key instead of a development key. Versions 1.0.1 and earlier must be uninstalled before installing 1.0.2.
+- Link the Telegram channel from the README.
+
 ## [1.0.1] - 2026-12-15
 
 ### Added
