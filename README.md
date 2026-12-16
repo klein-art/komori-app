@@ -29,7 +29,8 @@ not affiliated with or endorsed by either project.
 - بلا تتبّع ولا إعلانات، والتطبيق لا يستضيف أي محتوى.
 
 [حمّل أحدث إصدار](https://github.com/klein-art/komori-app/releases) — يتطلب أندرويد 8.0
-أو أحدث. راجع [ROADMAP.md](ROADMAP.md) لمعرفة ما هو قادم.
+أو أحدث. راجع [ROADMAP.md](ROADMAP.md) لمعرفة ما هو قادم. للمزيد من
+اللقطات وخطوات التثبيت، افتح [موقع كوموري](https://klein-art.github.io/komori-app/).
 
 ## Why Komori instead of Mihon?
 
@@ -91,7 +92,9 @@ https://github.com/klein-art/komori-app
 ```
 
 Release announcements are also posted to [@komori_app](https://t.me/komori_app)
-on Telegram.
+on Telegram. There is an Arabic-first website with screenshots and install
+steps at <https://klein-art.github.io/komori-app/> (English:
+<https://klein-art.github.io/komori-app/en/>).
 
 ## Building
 
