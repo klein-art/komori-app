@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Zwischenspeicher geleert, %1$d Dateien gelöscht</string>
+    <string name="notification_chapters_single_and_more">Kapitel %1$s und %2$d mehr</string>
+    <string name="pref_refresh_library_covers">Bibliothekscover aktualisieren</string>
+    <string name="clear_database_source_item_count">%1$d Nicht-Bibliothekseinträge in der Datenbank</string>
+    <string name="crash_screen_description">%s ist auf einen unerwarteten Fehler gestoßen. Wir empfehlen dir, die Absturzprotokolle in unseren Support-Kanal auf GitHub zu teilen.</string>
+</resources>

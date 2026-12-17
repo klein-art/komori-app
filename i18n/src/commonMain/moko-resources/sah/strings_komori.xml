@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Кээс ыраастанна. %1$d билэ сотторуллубут этэ</string>
+    <string name="pref_refresh_library_covers">Бэбэлэтиэкэҕэ баар маанга таһын чэбдигирии</string>
+</resources>

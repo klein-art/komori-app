@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_chapters_single_and_more">Skyrius %1$s ir %2$d daugiau</string>
+    <string name="cache_deleted">Talpykla išvalyta. %1$d failai buvo ištrinti</string>
+    <string name="clear_database_source_item_count">%1$d nebibliotekiniai įrašai duomenų bazėje</string>
+    <string name="pref_refresh_library_covers">Atnaujinti bibliotekos viršelius</string>
+    <string name="crash_screen_description">%s susidūrė su netikėta klaida. Siūlome padaryti šio pranešimo ekrano nuotrauką, išsisaugoti gedimų žurnalus ir pasidalyti tuo mūsų „GitHub“ palaikymo kanale.</string>
+</resources>

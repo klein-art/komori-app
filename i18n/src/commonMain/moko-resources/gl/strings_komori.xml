@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clear_database_source_item_count">Hai %1$d elementos na base de datos que non están na biblioteca</string>
+    <string name="pref_refresh_library_covers">Actualizar as portadas da biblioteca</string>
+    <string name="cache_deleted">Borrouse a caché. Elimináronse %1$d ficheiros</string>
+    <string name="notification_chapters_single_and_more">Capítulo %1$s e %2$d máis</string>
+    <string name="crash_screen_description">%s pechouse por un problema inesperado. Aconsellámoste que compartas os rexistros de erros na canle de soporte no GitHub (en inglés).</string>
+</resources>

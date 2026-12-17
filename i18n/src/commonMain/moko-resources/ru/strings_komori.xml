@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Кэш очищен, %1$d файлов удалено</string>
+    <string name="notification_chapters_single_and_more">Глава %1$s и ещё %2$d</string>
+    <string name="pref_refresh_library_covers">Обновить обложки серий</string>
+    <string name="clear_database_source_item_count">%1$d не библиотечных серий в базе данных</string>
+    <string name="crash_screen_description">%s столкнулось с непредвиденной ошибкой. Мы рекомендуем поделиться журналом сбоев в нашем GitHub-сервере в ветке поддержки.</string>
+</resources>

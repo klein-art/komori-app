@@ -146,8 +146,9 @@ Questions and setup help belong in
 [Discussions](https://github.com/klein-art/komori-app/discussions) rather than
 the issue tracker.
 
-Translations live in `i18n/src/commonMain/moko-resources`; missing or corrected
-strings can be submitted as a pull request.
+Translations live in `i18n/src/commonMain/moko-resources`; shared strings follow Mihon's
+translations, and Komori-only or Komori-rewritten strings (`strings_komori.xml`) can be
+contributed as pull requests. See [i18n/README.md](i18n/README.md).
 
 [ROADMAP.md](ROADMAP.md) lists what is planned next.
 

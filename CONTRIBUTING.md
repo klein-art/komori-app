@@ -35,8 +35,9 @@ tracker is for reproducible bugs and concrete feature requests.
 
 # Translations
 
-Translations live in `i18n/src/commonMain/moko-resources`. Corrections and new
-translations can be submitted as pull requests.
+Translations live in `i18n/src/commonMain/moko-resources`. Shared strings (`strings.xml`) follow
+Mihon's translations; Komori-only and Komori-rewritten strings (`strings_komori.xml`) and corrections
+can be submitted as pull requests. See [i18n/README.md](i18n/README.md) for the file layout and sync tooling.
 
 # Forks
 

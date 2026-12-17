@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_chapters_single_and_more">قسمت %1$s و %2$d قسمت دیگر</string>
+    <string name="pref_refresh_library_covers">تازه کردن عکس روی جلد مانگاها</string>
+    <string name="cache_deleted">حافظه نهان پاک شد. %1$d فایل پاک شدند</string>
+    <string name="clear_database_source_item_count">%1$d ورودی غیرکتابخانه‌ای در پایگاه داده</string>
+    <string name="crash_screen_description">%s با خطای غیرمنتظره‌ای مواجه شد. پیشنهاد می‌کنیم گزارش‌های خرابی را در کانال پشتیبانی ما در دیسکورد به اشتراک بگذارید.</string>
+</resources>

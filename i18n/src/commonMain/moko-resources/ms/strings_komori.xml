@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Cache dihapuskan, %1$d fail dipadam</string>
+    <string name="notification_chapters_single_and_more">Bab %1$s dan %2$d lagi</string>
+    <string name="pref_refresh_library_covers">Segar semula muka hadapan pustaka</string>
+    <string name="clear_database_source_item_count">%1$d entri bukan pustaka dalam pangkalan data</string>
+    <string name="crash_screen_description">%s mengalami ralat tidak dijangka. Kami mencadangkan anda untuk kongsi log kerosakan melalui saluran bantuan kami dalam GitHub.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_chapters_single_and_more">%1$s сыпӑкӗ тата ытти %2$d</string>
+    <string name="pref_refresh_library_covers">Вулавӑшри манкӑсен хуплашкисене ҫӗнет</string>
+    <string name="cache_deleted">Кеша тастнӑ. %1$d файла катертнӗ</string>
+</resources>

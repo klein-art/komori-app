@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Memòria temporànea isbodiada. %1$d documentos sunt istados iscantzellados</string>
+    <string name="notification_chapters_single_and_more">Capìtulu %1$s e àteros %2$d</string>
+    <string name="pref_refresh_library_covers">Annoa sas coberteddas de sa biblioteca</string>
+    <string name="clear_database_source_item_count">%1$d elementos chi non sunt in sa biblioteca in sa base de datos</string>
+    <string name="crash_screen_description">%s at tentu un\'errore non prevìdidu. Ti cussigiamus de cumpartzire sos registros de sas serraduras anòmalas in su canale de suportu nostru de GitHub.</string>
+</resources>

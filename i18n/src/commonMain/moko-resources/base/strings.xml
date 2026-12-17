@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Komori</string>
 
     <!-- Generic strings -->
     <string name="on">On</string>
@@ -44,11 +43,6 @@
     <string name="label_started">Started</string>
     <string name="label_local">Local</string>
     <string name="label_downloaded">Downloaded</string>
-    <string name="komori_discover">Discover</string>
-    <string name="komori_latest">Latest releases</string>
-    <string name="komori_most_viewed">Popular across sources</string>
-    <string name="komori_no_titles">No titles available</string>
-    <string name="komori_loading_sources">Loading titles from sources…</string>
 
     <string name="unlock_app_title">Unlock %s</string>
     <string name="confirm_lock_change">Authenticate to confirm change</string>
@@ -638,31 +632,11 @@
     <string name="restoring_backup_canceled">Canceled restore</string>
     <string name="backup_info">You should keep copies of backups in other places as well. Backups may contain sensitive data including any stored passwords; be careful if sharing.</string>
     <string name="last_auto_backup_info">Last automatically backed up: %s</string>
-    <string name="google_drive_backup">Google Drive sync</string>
-    <string name="google_drive_backup_info">Backups are stored in a private folder in your Google Drive. No Komori server is involved, and the app can\'t see the rest of your Drive.</string>
-    <string name="google_drive_sign_in">Sign in with Google</string>
-    <string name="google_drive_sign_in_info">Sign in to keep a copy of your library backup in Google Drive and restore it on other devices.</string>
-    <string name="google_drive_signed_in">Signed in as %s</string>
-    <string name="google_drive_auto_upload">Upload backups automatically</string>
-    <string name="google_drive_auto_upload_info">After every automatic or manual backup, upload the backup to Google Drive.</string>
-    <string name="google_drive_sync_now">Back up to Google Drive</string>
-    <string name="google_drive_last_sync">Last synced: %s</string>
-    <string name="google_drive_restore">Restore from Google Drive</string>
-    <string name="google_drive_sign_out">Sign out</string>
-    <string name="google_drive_connected">Connected to Google Drive</string>
-    <string name="google_drive_connect_error">Couldn\'t connect to Google Drive</string>
-    <string name="google_drive_sign_in_cancelled">Google sign-in cancelled</string>
-    <string name="google_drive_auth_required">Sign in to Google Drive again to continue</string>
-    <string name="google_drive_sync_complete">Backup uploaded to Google Drive</string>
-    <string name="google_drive_sync_error">Google Drive backup failed: %s</string>
-    <string name="google_drive_no_backup">No backup found in Google Drive</string>
-    <string name="google_drive_unavailable">Google Play services is not available</string>
     <string name="label_data">Data</string>
     <string name="pref_storage_usage">Storage usage</string>
     <string name="available_disk_space_info">Available: %1$s / Total: %2$s</string>
     <string name="pref_clear_chapter_cache">Clear chapter cache</string>
     <string name="used_cache">Used: %1$s</string>
-    <string name="cache_deleted">Cache cleared, %1$d files deleted</string>
     <string name="cache_delete_error">Error occurred while clearing</string>
     <string name="pref_auto_clear_chapter_cache">Clear chapter cache on app launch</string>
     <string name="export">Export</string>
@@ -687,7 +661,6 @@
     <string name="download_cache_invalidated">Recreating download index</string>
     <string name="pref_clear_database">Clear database</string>
     <string name="pref_clear_database_summary">Delete history for entries that are not saved in your library</string>
-    <string name="clear_database_source_item_count">%1$d non-library entries in database</string>
     <string name="clear_database_text">You’re about to remove entries from the database</string>
     <string name="clear_database_history_warning">Read chapters and progress of non-library entries will be lost</string>
     <string name="clear_db_exclude_read">Keep entries with read chapters</string>
@@ -695,7 +668,6 @@
     <string name="database_clean">Nothing to clear</string>
     <string name="pref_clear_webview_data">Clear WebView data</string>
     <string name="webview_data_deleted">WebView data cleared</string>
-    <string name="pref_refresh_library_covers">Refresh library covers</string>
     <string name="pref_reset_viewer_flags">Reset per-series reader settings</string>
     <string name="pref_reset_viewer_flags_summary">Resets reading mode and orientation of all series</string>
     <string name="pref_reset_viewer_flags_success">All reader settings reset</string>
@@ -949,7 +921,6 @@
 
     <!-- Crash screen -->
     <string name="crash_screen_title">Whoops!</string>
-    <string name="crash_screen_description">%s ran into an unexpected error. We suggest you share the crash logs in an issue on GitHub.</string>
     <string name="crash_screen_restart_application">Restart the application</string>
 
     <!-- Stats screen -->
@@ -979,7 +950,6 @@
     <string name="notification_size_warning">Large updates harm sources and may lead to slower updates and also increased battery usage. Tap to learn more.</string>
     <string name="notification_new_chapters">New chapters found</string>
     <string name="notification_chapters_single">Chapter %1$s</string>
-    <string name="notification_chapters_single_and_more">Chapter %1$s and %2$d more</string>
     <string name="notification_chapters_multiple">Chapters %1$s</string>
     <string name="notification_cover_update_failed">Failed to update cover</string>
     <string name="notification_first_add_to_library">Please add the entry to your library before doing this</string>
@@ -1104,62 +1074,4 @@
     <string name="migrationListScreen.progressDialog.cancelLabel">Cancel</string>
     <string name="migrationListScreen.matchWithoutChapterToast">No chapters found, this entry cannot be used for migration</string>
 
-
-
-    <string name="theme_custom">Custom</string>
-    <string name="pref_custom_theme_studio">Color &amp; Glass Studio</string>
-    <string name="pref_custom_theme_color">Custom accent color</string>
-    <string name="pref_custom_color_hex">Hex color</string>
-    <string name="pref_custom_color_presets">Curated colors</string>
-    <string name="pref_custom_palette_style">Color harmony</string>
-    <string name="palette_style_expressive">Expressive</string>
-    <string name="palette_style_tonal">Balanced</string>
-    <string name="palette_style_vibrant">Vibrant</string>
-    <string name="palette_style_soft">Soft Pastel</string>
-    <string name="palette_style_rainbow">Aurora</string>
-    <string name="palette_style_monochrome">Mono</string>
-    <string name="pref_liquid_glass_style">Liquid Glass style</string>
-    <string name="liquid_glass_off">Off</string>
-    <string name="liquid_glass_subtle">Subtle</string>
-    <string name="liquid_glass_liquid">Liquid Glass</string>
-    <string name="liquid_glass_crystal">Crystal</string>
-    <string name="pref_ambient_backdrop">Ambient color glow</string>
-    <string name="pref_ambient_backdrop_summary">Soft adaptive aura behind glass surfaces</string>
-    <string name="pref_eye_comfort_mode">Eye-comfort mode</string>
-    <string name="pref_eye_comfort_mode_summary">Warm paper tones and softer contrast to reduce eye strain</string>
-    <string name="pref_eye_comfort_warmth">Warmth intensity</string>
-    <string name="pref_category_glass_comfort">Liquid Glass &amp; Eye Comfort</string>
-    <string name="action_apply_color">Apply</string>
-    <string name="komori_tagline">Modern Liquid Glass Reader</string>
-    <string name="profile_title">My profile</string>
-    <string name="profile_default_name">Manga reader</string>
-    <string name="profile_name">Display name</string>
-    <string name="profile_bio">About me</string>
-    <string name="profile_pick_avatar">Choose an avatar</string>
-    <string name="profile_read_chapters">chapters read</string>
-    <string name="profile_reading_time_hours">Reading time</string>
-    <string name="profile_hours">hours</string>
-    <string name="profile_monthly_chapters">Chapters by month</string>
-    <string name="profile_year_progress">Your year so far</string>
-    <string name="profile_chapters_this_year">this year</string>
-    <string name="profile_chapters_last_year">last year</string>
-    <string name="profile_top_categories">Most-read categories</string>
-    <string name="profile_no_category_data">Read chapters from categorized titles to see your favorites.</string>
-    <string name="profile_badges">Achievements</string>
-    <string name="profile_badge_first">First chapter</string>
-    <string name="profile_badge_100">100 chapters</string>
-    <string name="profile_badge_500">500 chapters</string>
-    <string name="profile_badge_1000">1,000 chapters</string>
-    <string name="profile_badge_long_series">Long-series finisher</string>
-    <string name="profile_badge_unlocked">Unlocked</string>
-    <string name="profile_badge_locked">Keep reading</string>
-    <string name="profile_lists">Reading lists</string>
-    <string name="profile_import_list">Import a shared list</string>
-    <string name="profile_import_paste">Paste list data</string>
-    <string name="profile_imported">Imported titles</string>
-    <string name="profile_import_error">This list could not be imported.</string>
-    <string name="profile_no_lists">Create categories in your library to use them as reading lists.</string>
-    <string name="profile_list_titles">titles</string>
-    <string name="profile_share_list">Share reading list</string>
-    <string name="profile_new_year">New reading year</string>
 </resources>

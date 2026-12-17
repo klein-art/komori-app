@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">ქეში გასუფთავებულია. წაიშალა %1$d ფაილი</string>
+    <string name="pref_refresh_library_covers">ბიბლიოთეკის მანგების ყდის ცვლილება</string>
+    <string name="notification_chapters_single_and_more">თავი %1$s და %2$d მეტი</string>
+</resources>

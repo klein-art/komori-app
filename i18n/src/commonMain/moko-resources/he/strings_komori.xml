@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_chapters_single_and_more">פרק %1$s ו-%2$d נוספים</string>
+    <string name="cache_deleted">זיכרון המטמון נוקה. %1$d קבצים נמחקו</string>
+    <string name="clear_database_source_item_count">יש %1$d פריטים שנמצאים במסד הנתונים אבל לא בספרייה</string>
+    <string name="pref_refresh_library_covers">רענן כריכות ספרייה</string>
+    <string name="crash_screen_description">%s נתקל בשגיאה בלתי צפויה. אנו ממליצים שתשתף את דוחות השגיאה שלך בערוץ התמיכה שלנו בדיסקורד.</string>
+</resources>

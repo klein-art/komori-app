@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">कैश साफ़ किया गया %1$d फ़ाइलों को हटा दिया गया है</string>
+    <string name="notification_chapters_single_and_more">अध्याय %1$s और %2$d अधिक</string>
+    <string name="pref_refresh_library_covers">रिफ्रेश पुस्तकालय मंगा कवर</string>
+    <string name="clear_database_source_item_count">डेटाबेस में %1$d गैर-पुस्तकालय आइटम</string>
+    <string name="crash_screen_description">%s को एक अप्रत्याशित त्रुटि का सामना करना पड़ा। हम सुझाव देते हैं कि आप क्रैश लॉग्स हमारे GitHub सपोर्ट चैनल में साझा करें।</string>
+</resources>

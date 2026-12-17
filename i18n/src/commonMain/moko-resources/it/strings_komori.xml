@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">Cache cancellat, %1$d file cancellati</string>
+    <string name="notification_chapters_single_and_more">Capitolo %1$s e altri %2$d</string>
+    <string name="pref_refresh_library_covers">Aggiorna le copertine della libreria</string>
+    <string name="clear_database_source_item_count">%1$d voci non presenti in libreria nel database</string>
+    <string name="crash_screen_description">%s ha riscontrato un errore imprevisto. Ti suggeriamo di condividere il registro degli arresti anomali nel nostro canale di supporto su GitHub.</string>
+</resources>

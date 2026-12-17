@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cache_deleted">已清除缓存，删除了 %1$d 个文件</string>
+    <string name="notification_chapters_single_and_more">第 %1$s 章及另外 %2$d 章</string>
+    <string name="pref_refresh_library_covers">刷新书架封面</string>
+    <string name="clear_database_source_item_count">数据库中有 %1$d 部作品未添加到书架</string>
+    <string name="crash_screen_description">%s 发生了意外错误。建议你反馈时提供崩溃日志。</string>
+</resources>
